@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Saira</title>
+
+<style>
+body{
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+font-family:Arial;
+text-align:center;
+padding-top:100px;
+}
+
+.box{
+background:white;
+width:80%;
+max-width:420px;
+margin:auto;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+button{
+padding:10px 20px;
+margin-top:15px;
+border:none;
+border-radius:10px;
+font-size:16px;
+cursor:pointer;
+}
+
+.wave{background:#ff4b7d;color:white;}
+.why{background:#ff914d;color:white;}
+.hehe{background:#ff6ec7;color:white;}
+.yes{background:#4CAF50;color:white;}
+.no{background:#ff4b4b;color:white;}
+
+.screen{display:none;}
+#screen1{display:block;}
+
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<!-- SCREEN 1 -->
+<div id="screen1" class="screen">
+<h1>Hieee Saira 👋</h1>
+<p>I wanted to say something...</p>
+<button class="wave" onclick="wave()">👋 Wave</button>
+</div>
+
+<!-- SCREEN 2 -->
+<div id="screen2" class="screen">
+<p id="pickup">Are you a magician?</p>
+<button class="why" onclick="showAnswer()">Why?</button>
+</div>
+
+<!-- SCREEN 3 -->
+<div id="screen3" class="screen">
+<p>Because whenever I look at you, everyone else disappears ✨</p>
+<button class="hehe" onclick="next()">Hehe 🫣</button>
+</div>
+
+<!-- SCREEN 4 -->
+<div id="screen4" class="screen">
+<h3>Do you accept this pickup line?</h3>
+
+<button class="yes" onclick="yesClick()">Yes</button>
+<button class="no" id="noBtn" onclick="noClick()">No</button>
+
+<p id="result"></p>
+</div>
+
+</div>
+
+<script>
+
+function hideAll(){
+document.getElementById("screen1").style.display="none";
+document.getElementById("screen2").style.display="none";
+document.getElementById("screen3").style.display="none";
+document.getElementById("screen4").style.display="none";
+}
+
+function wave(){
+hideAll();
+document.getElementById("screen2").style.display="block";
+}
+
+function showAnswer(){
+hideAll();
+document.getElementById("screen3").style.display="block";
+}
+
+function next(){
+hideAll();
+document.getElementById("screen4").style.display="block";
+}
+
+function yesClick(){
+document.getElementById("result").innerHTML="Thankssss 😄✨";
+}
+
+function noClick(){
+let btn=document.getElementById("noBtn");
+btn.innerHTML="💥 Crack!";
+setTimeout(function(){
+btn.style.display="none";
+},700);
+}
+
+</script>
+
+</body>
+</html>
